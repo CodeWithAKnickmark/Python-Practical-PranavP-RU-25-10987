@@ -1,7 +1,7 @@
 # Python Practical Assignment
 
-- **Name:** Piyush Kumar
-- **Roll Number:** RU-25-10964
+- **Name:** Pranav P
+- **Roll Number:** RU-25-10987
 - **Section:** 3-C
 
 ## Attempted Questions
